@@ -13,7 +13,7 @@ Her vises et overblik over alle de køretøjer, der er oprettet i FleetOptimiser
 ### Sådan konfigurerer du et enkelt eller få køretøjer: ###
 1. Hvis du vil søge et specifikt køretøj frem, kan du enten åbne søgefeltet ved at klikke på søgeikonet, eller aktivere filterfunktionen ved at klikke på filtreringsknappen
 2. Vælg køretøjet du gerne vil redigere ved at klikke på blyantsikonet
-3. Indtast de nødvendige metadata i felterne og klik opdater. Du kan se en oversigt over nødvendige metadata i afsnittet nedenfor
+3. Indtast de nødvendige metadata i felterne og klik opdater. Du kan se en oversigt over nødvendige metadata i afsnittet nedenfor. OBS det er her vigtigt, at felterne udfyldes præcis som de fremgår i FleetOptimisers opsætning - også store og små bogstaver. 
 4. Hvis I har udfaset et køretøj, men fortsat gerne vil kunne simulere på historiske data, kan I deaktivere hentning af nye GPS-data ved at klikke på det grønne elstik.
 5. Er en bil blevet flyttet fra én lokation til en anden, men I har glemt at rette det, kan I flytte turene til den nye lokation, fra en given dato ved at klikke på waypoint-ikonet.
 6. Hvis du vil tilføje et testkøretøj eksempelvis hvis I står overfor et udbud på nye biler eller vil simulere med cykler, kan I oprette nye køretøjer ved at klikke på knappen.
